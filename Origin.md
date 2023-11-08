@@ -11,3 +11,5 @@ At that time, we added our own JSON input/output class to Jindolf, which became 
 ### from OSDN
 
 Jovsonz was hosted on [OSDN](https://osdn.net/projects/jovsonz/wiki/FrontPage) until about October 2023, when it migrated to GitHub due to prolonged problems with OSDN availability.
+
+OSDN was formerly known as SourceForge.JP.
