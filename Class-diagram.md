@@ -7,8 +7,8 @@ JsValue <|-- JsNumber
 JsValue <|-- JsBoolean
 JsValue <|-- JsNull
 JsValue <|-- JsComposition
-JsComposition <-- JsArray
-JsComposition <-- JsObject
+JsComposition <|-- JsArray
+JsComposition <|-- JsObject
 JsObject *-- "*" JsPair
 JsPair *-- JsValue
 JsPair : String name
