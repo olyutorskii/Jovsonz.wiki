@@ -5,14 +5,14 @@ classDiagram
 JsValue <|-- JsComposition
 JsComposition <-- JsArray
 JsComposition <-- JsObject
-JsObject *-- JsPair
+JsObject *-- "*" JsPair
 JsPair *-- JsValue
 JsPair : String name
 JsValue <|-- JsNumber
 JsValue <|-- JsNull
 JsValue <|-- JsBoolean
 JsValue <|-- JsString
-JsArray *-- JsValue
+JsArray *-- "*" JsValue
 JsonSource *-- Reader
 UnmodIterator *-- Iterator
 ValueVisitor <|-- JsonAppender
