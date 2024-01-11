@@ -2,7 +2,7 @@
 
 ### Origin
 
-Around 2011, [Jindolf](https://github.com/olyutorskii/Jindolf) needed a data format to file the various settings.
+Around 2009, [Jindolf](https://github.com/olyutorskii/Jindolf) needed a data format to file the various settings.
 
 JSON was a candidate, but at the time we could not find a library for Java provided under the MIT license. Because Jindolf was provided as a single JAR application under the MIT license
 
